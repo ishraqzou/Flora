@@ -22,5 +22,5 @@ Suivi de croissance (graphique) · Journal · Diagnostic par photo · Météo lo
 - Identification indicative, météo et identification nécessitent internet.
 - Les notifications WorkManager peuvent avoir quelques minutes de décalage.
 
-## Auteurs
-Guesmi Ranya · Ben Hamed Chaima · Zouaoui Ichrak
+## Auteur
+Zouaoui Ichrak
