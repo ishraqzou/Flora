@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".FloraApp"
+        android:allowBackup="true"
+        android:icon="@drawable/logo_pot"
+        android:label="Flora"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Flora">
+
+        <activity android:name=".SplashActivity" android:exported="true"
+            android:theme="@style/Theme.Flora.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".MainActivity" android:theme="@style/Theme.Flora.NoActionBar" />
+        <activity android:name=".PlantListActivity" android:label="Mes Plantes"
+            android:parentActivityName=".MainActivity" />
+        <activity android:name=".AddPlantActivity" android:label="Ajouter une plante"
+            android:parentActivityName=".PlantListActivity" />
+        <activity android:name=".PlantDetailActivity" android:label="Fiche plante"
+            android:parentActivityName=".PlantListActivity" />
+        <activity android:name=".RemindersActivity" android:label="Rappels d'entretien"
+            android:parentActivityName=".MainActivity" />
+        <activity android:name=".GrowthActivity" android:label="Suivi de croissance"
+            android:parentActivityName=".MainActivity" />
+        <activity android:name=".JournalActivity" android:label="Journal des plantes"
+            android:parentActivityName=".MainActivity" />
+        <activity android:name=".DiagnosisActivity" android:label="Diagnostic des plantes"
+            android:parentActivityName=".MainActivity" />
+        <activity android:name=".WeatherActivity" android:label="Météo locale"
+            android:parentActivityName=".MainActivity" />
+        <activity android:name=".SettingsActivity" android:label="Profil et paramètres"
+            android:parentActivityName=".MainActivity" />
+    </application>
+</manifest>

@@ -1,0 +1,8 @@
+<resources>
+    <color name="flora_dark">#2E6B34</color>
+    <color name="flora_mid">#7A9A6B</color>
+    <color name="flora_light">#DCE8CE</color>
+    <color name="flora_bg">#F4F0E6</color>
+    <color name="flora_splash">#B5D6B2</color>
+    <color name="flora_orange">#E67E22</color>
+</resources>

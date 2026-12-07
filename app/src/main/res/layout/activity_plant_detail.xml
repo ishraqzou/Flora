@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="16dp">
+    <ImageView android:id="@+id/ivPhoto" android:layout_width="match_parent"
+        android:layout_height="220dp" android:background="@drawable/bg_input"
+        android:scaleType="centerCrop" android:contentDescription="Photo" />
+    <TextView android:id="@+id/tvName" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:gravity="center" android:padding="12dp"
+        android:textColor="@color/flora_dark" android:textSize="24sp" android:textStyle="bold" />
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+        android:layout_height="wrap_content" app:cardBackgroundColor="@color/flora_light"
+        app:cardCornerRadius="16dp" app:cardElevation="0dp">
+      <TextView android:id="@+id/tvInfo" android:layout_width="match_parent"
+          android:layout_height="wrap_content" android:padding="14dp" android:textColor="#333333"
+          android:lineSpacingExtra="4dp" />
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="10dp"
+        app:cardBackgroundColor="@color/flora_light" app:cardCornerRadius="16dp"
+        app:cardElevation="0dp">
+      <TextView android:id="@+id/tvCare" android:layout_width="match_parent"
+          android:layout_height="wrap_content" android:padding="14dp" android:textColor="#333333"
+          android:lineSpacingExtra="4dp" />
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="10dp"
+        app:cardBackgroundColor="@color/flora_light" app:cardCornerRadius="16dp"
+        app:cardElevation="0dp">
+      <TextView android:id="@+id/tvTips" android:layout_width="match_parent"
+          android:layout_height="wrap_content" android:padding="14dp" android:textColor="#333333"
+          android:lineSpacingExtra="4dp" />
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnWater"
+        style="@style/FloraSoftButton" android:text="💧 Marquer comme arrosée" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnRemind"
+        style="@style/FloraSoftButton" android:text="⏰ Ajouter un rappel" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnDelete"
+        style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="🗑 Supprimer la plante"
+        android:textColor="#B00020" />
+  </LinearLayout>
+</ScrollView>
